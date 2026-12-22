@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jiangxi Qianqing Sports Culture Development Co., Ltd | Golf Accessories Manufacturer</title>
+<meta name="description" content="B2B manufacturer and exporter of bamboo/wood/plastic golf tees, golf grips, golf balls and custom golf accessories. OEM / ODM, low MOQ, worldwide shipping, ISO9001 & CE certified.">
+<style>
+  :root{
+    --green:#16402f;
+    --green-2:#1f5641;
+    --cream:#f7f4ee;
+    --ink:#1c2321;
+    --muted:#6b7770;
+    --line:#e2ddd2;
+    --gold:#c08a3e;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:"Helvetica Neue",Helvetica,Arial,"PingFang SC","Microsoft YaHei",sans-serif;
+    color:var(--ink);background:#fff;line-height:1.65;-webkit-font-smoothing:antialiased;
+  }
+  img{display:block;max-width:100%;}
+  a{color:inherit;text-decoration:none;}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 24px;}
+  .serif{font-family:Georgia,"Times New Roman","Songti SC",serif;}
+  /* ===== Nav ===== */
+  header{
+    position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);
+    backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:20px;}
+  .logo{display:flex;align-items:center;gap:9px;font-weight:700;letter-spacing:.5px;font-size:17px;color:var(--green);}
+  .logo i{width:26px;height:26px;border-radius:50%;background:var(--green);display:inline-block;position:relative;}
+  .logo i::after{content:"";position:absolute;inset:7px;border-radius:50%;background:#8fbf9f;}
+  .nav-links{display:flex;gap:26px;font-size:14px;color:#3d4a45;}
+  .nav-links a:hover{color:var(--green);}
+  .nav-cta{
+    display:inline-flex;align-items:center;gap:8px;background:var(--green);color:#fff;
+    padding:10px 20px;border-radius:999px;font-size:14px;font-weight:600;transition:.25s;
+  }
+  .nav-cta:hover{background:var(--green-2);}
+  /* ===== Hero ===== */
+  .hero{
+    background:linear-gradient(160deg,#123324 0%,#1d5340 58%,#2b6b52 100%);
+    color:#fff;padding:88px 0 96px;position:relative;overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;right:-140px;top:-120px;width:460px;height:460px;border-radius:50%;
+    background:radial-gradient(circle,rgba(255,255,255,.14),transparent 68%);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;position:relative;z-index:2;}
+  .eyebrow{
+    display:inline-block;font-size:12px;letter-spacing:2.4px;text-transform:uppercase;
+    color:#c9e3d3;border:1px solid rgba(255,255,255,.28);padding:6px 14px;border-radius:999px;margin-bottom:24px;
+  }
+  .hero h1{font-size:46px;line-height:1.2;font-weight:700;letter-spacing:-.5px;margin-bottom:20px;}
+  .hero h1 em{font-style:normal;color:#e6c58f;}
+  .hero p{font-size:16px;color:#d3e3da;max-width:480px;margin-bottom:32px;}
+  .hero-btns{display:flex;gap:14px;flex-wrap:wrap;}
+  .btn-primary{background:#fff;color:var(--green);padding:13px 26px;border-radius:999px;font-weight:700;font-size:15px;transition:.25s;}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.18);}
+  .btn-ghost{border:1px solid rgba(255,255,255,.42);color:#fff;padding:13px 26px;border-radius:999px;font-size:15px;transition:.25s;}
+  .btn-ghost:hover{background:rgba(255,255,255,.12);}
+  .hero-card{
+    background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.2);
+    border-radius:18px;padding:26px;backdrop-filter:blur(4px);
+  }
+  .hero-card h3{font-size:13px;letter-spacing:1.6px;text-transform:uppercase;color:#bcd8c8;margin-bottom:18px;font-weight:600;}
+  .hero-card ul{list-style:none;display:grid;gap:14px;}
+  .hero-card li{display:flex;justify-content:space-between;font-size:14.5px;color:#eaf3ee;border-bottom:1px dashed rgba(255,255,255,.16);padding-bottom:11px;}
+  .hero-card li:last-child{border:none;padding-bottom:0;}
+  .hero-card li b{color:#e6c58f;font-weight:700;}
+  /* ===== Stats ===== */
+  .stats{background:var(--cream);border-bottom:1px solid var(--line);}
+  .stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:34px 0;text-align:center;}
+  .stats-grid b{display:block;font-size:28px;color:var(--green);font-family:Georgia,serif;}
+  .stats-grid span{font-size:13px;color:var(--muted);letter-spacing:.4px;}
+  /* ===== Sections ===== */
+  section{padding:78px 0;}
+  .sec-head{max-width:620px;margin-bottom:44px;}
+  .sec-head .tag{font-size:12px;letter-spacing:2.2px;text-transform:uppercase;color:var(--gold);font-weight:700;}
+  .sec-head h2{font-size:32px;line-height:1.28;color:var(--green);margin:10px 0 12px;font-weight:700;letter-spacing:-.3px;}
+  .sec-head p{color:var(--muted);font-size:15px;}
+  /* Products */
+  .grid-products{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;}
+  .card{
+    border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff;
+    transition:.28s;display:flex;flex-direction:column;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(22,64,47,.1);border-color:#cdd8d1;}
+  .ph{
+    height:210px;background:linear-gradient(135deg,#eef2ee,#e3ebe5);
+    display:flex;align-items:center;justify-content:center;color:#9aab9f;
+    font-size:12.5px;letter-spacing:1.4px;text-transform:uppercase;position:relative;
+  }
+  .ph::after{content:"";position:absolute;inset:14px;border:1px dashed #cdd8d1;border-radius:10px;}
+  .card-body{padding:22px;display:flex;flex-direction:column;gap:9px;flex:1;}
+  .card-body h3{font-size:17px;color:var(--green);font-weight:700;}
+  .card-body p{font-size:13.6px;color:var(--muted);}
+  .spec{font-size:12.5px;color:#4c5a53;background:#f4f7f4;border-radius:8px;padding:8px 11px;margin-top:auto;}
+  .card-link{font-size:13.5px;font-weight:700;color:var(--gold);margin-top:6px;}
+  .card-link:hover{color:var(--green);}
+  /* Spec table */
+  .spec-wrap{background:var(--cream);}
+  table{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden;font-size:14px;}
+  thead th{background:var(--green);color:#fff;text-align:left;padding:15px 18px;font-weight:600;font-size:13.5px;letter-spacing:.3px;}
+  tbody td{padding:14px 18px;border-bottom:1px solid var(--line);color:#3d4a45;}
+  tbody tr:last-child td{border-bottom:none;}
+  tbody tr:nth-child(even){background:#fbfaf6;}
+  .table-note{font-size:12.5px;color:var(--muted);margin-top:14px;}
+  /* Why us */
+  .grid-why{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;}
+  .why-item{display:flex;gap:16px;padding:24px;border:1px solid var(--line);border-radius:14px;background:#fff;}
+  .num{
+    flex:0 0 38px;height:38px;border-radius:10px;background:#eaf2ec;color:var(--green);
+    display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px;font-family:Georgia,serif;
+  }
+  .why-item h4{font-size:15.5px;color:var(--green);margin-bottom:5px;}
+  .why-item p{font-size:13.6px;color:var(--muted);}
+  /* Process */
+  .process{background:var(--green);color:#fff;}
+  .process .sec-head h2{color:#fff;}
+  .process .sec-head p{color:#c3d7cb;}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;}
+  .step{border-top:2px solid rgba(255,255,255,.22);padding-top:18px;}
+  .step b{display:block;font-family:Georgia,serif;font-size:22px;color:#e6c58f;margin-bottom:8px;}
+  .step h4{font-size:15px;margin-bottom:6px;}
+  .step p{font-size:13.4px;color:#c3d7cb;}
+  /* Contact */
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start;}
+  .contact-list{display:grid;gap:16px;margin-top:26px;}
+  .ci{display:flex;gap:14px;align-items:flex-start;}
+  .ci .ic{
+    flex:0 0 40px;height:40px;border-radius:11px;background:#eaf2ec;color:var(--green);
+    display:flex;align-items:center;justify-content:center;font-size:16px;
+  }
+  .ci b{display:block;font-size:13px;color:var(--muted);font-weight:500;letter-spacing:.3px;}
+  .ci span{font-size:15px;color:var(--ink);font-weight:600;}
+  .form{background:var(--cream);border:1px solid var(--line);border-radius:18px;padding:30px;}
+  .form h3{font-size:18px;color:var(--green);margin-bottom:6px;}
+  .form p.small{font-size:13px;color:var(--muted);margin-bottom:20px;}
+  .field{margin-bottom:14px;}
+  .field label{display:block;font-size:12.5px;color:#4c5a53;margin-bottom:6px;letter-spacing:.3px;}
+  .field input,.field textarea{
+    width:100%;padding:11px 13px;border:1px solid #d8d2c6;border-radius:9px;background:#fff;
+    font-size:14px;font-family:inherit;outline:none;transition:.2s;
+  }
+  .field input:focus,.field textarea:focus{border-color:var(--green-2);box-shadow:0 0 0 3px rgba(31,86,65,.1);}
+  .field textarea{resize:vertical;min-height:96px;}
+  .send{
+    width:100%;background:var(--green);color:#fff;border:none;padding:13px;border-radius:999px;
+    font-size:14.5px;font-weight:700;cursor:pointer;transition:.25s;font-family:inherit;
+  }
+  .send:hover{background:var(--green-2);}
+  /* Footer */
+  footer{background:#0f2b20;color:#9db4a8;padding:44px 0 30px;font-size:13.5px;}
+  .foot-grid{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;margin-bottom:28px;}
+  .foot-brand{max-width:320px;}
+  .foot-brand .logo{color:#fff;margin-bottom:12px;}
+  .foot-brand p{font-size:13px;color:#8fa89b;line-height:1.7;}
+  .foot-col h5{color:#fff;font-size:13px;letter-spacing:1px;text-transform:uppercase;margin-bottom:12px;}
+  .foot-col a{display:block;color:#9db4a8;font-size:13px;margin-bottom:8px;}
+  .foot-col a:hover{color:#e6c58f;}
+  .copy{border-top:1px solid rgba(255,255,255,.1);padding-top:20px;font-size:12.5px;color:#7d948a;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;}
+  @media (max-width:900px){
+    .hero-grid{grid-template-columns:1fr;gap:36px;}
+    .hero h1{font-size:34px;}
+    .grid-products{grid-template-columns:repeat(2,1fr);}
+    .stats-grid{grid-template-columns:repeat(2,1fr);gap:26px;}
+    .grid-why{grid-template-columns:1fr;}
+    .steps{grid-template-columns:repeat(2,1fr);}
+    .contact-grid{grid-template-columns:1fr;}
+    section{padding:56px 0;}
+    .nav-links{display:none;}
+    .sec-head h2{font-size:26px;}
+  }
+  @media (max-width:560px){
+    .grid-products{grid-template-columns:1fr;}
+    .steps{grid-template-columns:1fr;}
+    .hero h1{font-size:29px;}
+    .hero{padding:60px 0 66px;}
+  }
+</style>
+</head>
+<body>
+<!-- ===== 导航 ===== -->
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top"><i></i><span>Qianqing Sports</span></a>
+    <nav class="nav-links">
+      <a href="#products">Products</a>
+      <a href="#specs">Specifications</a>
+      <a href="#why">Why Us</a>
+      <a href="#process">OEM Process</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="nav-cta" href="#contact">Get a Quote</a>
+  </div>
+</header>
+<!-- ===== 首屏 ===== -->
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">B2B Manufacturer & Exporter</span>
+      <h1 class="serif">Professional <br><em>Golf Accessories</em></h1>
+      <p>Jiangxi Qianqing Sports Culture Development Co., Ltd. is a source factory integrating manufacturing and trade. ISO9001 & CE certified, OEM / ODM available, samples ready within 7 days, worldwide shipping to North America, Europe and Southeast Asia.</p>
+      <div class="hero-btns">
+        <a class="btn-primary" href="#products">View Products</a>
+        <a class="btn-ghost" href="#contact">Request Free Sample</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <h3>At a glance</h3>
+      <ul>
+        <li><span>Years in export</span><b>10+</b></li>
+        <li><span>Main markets</span><b>NA / EU / SEA</b></li>
+        <li><span>Sample lead time</span><b>5–7 days</b></li>
+        <li><span>Custom logo</span><b>Supported</b></li>
+        <li><span>Shipping terms</span><b>FOB / DDP</b></li>
+      </ul>
+    </div>
+  </div>
+</section>
+<!-- ===== 数据条 ===== -->
+<div class="stats">
+  <div class="wrap stats-grid">
+    <div><b>ISO9001</b><span>Quality Certified</span></div>
+    <div><b>CE</b><span>International Cert</span></div>
+    <div><b>7 Days</b><span>Sample Turnaround</span></div>
+    <div><b>100%</b><span>Pre-shipment QC</span></div>
+  </div>
+</div>
+<!-- ===== 产品 ===== -->
+<section id="products">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">Our Range</span>
+      <h2 class="serif">Main product lines</h2>
+      <p>Full-series golf accessories with custom logo, color and packaging. Send us your specification and we will quote within 12 hours.</p>
+    </div>
+    <div class="grid-products">
+      <!--1 Bamboo Golf Tees-->
+      <article class="card">
+        <img class="ph" src="images/bamboo-tee.jpg" alt="Bamboo golf tees">
+        <div class="card-body">
+          <h3>Bamboo Golf Tees</h3>
+          <p>Natural bamboo material, customizable colors and multiple sizes for golf course usage.</p>
+          <div class="spec">Custom size & logo · Bulk carton packing</div>
+          <a class="card-link" href="#contact">Ask for price →</a>
+        </div>
+      </article>
+      <!--2 Wood Golf Tees-->
+      <article class="card">
+        <img class="ph" src="images/wood-tee.jpg" alt="Wood golf tees">
+        <div class="card-body">
+          <h3>Wood Golf Tees</h3>
+          <p>Solid wooden golf tees, support custom printing logo, various color options.</p>
+          <div class="spec">Custom size & logo · Bulk carton packing</div>
+          <a class="card-link" href="#contact">Ask for price →</a>
+        </div>
+      </article>
+      <!--3 Plastic Golf Tees-->
+      <article class="card">
+        <img class="ph" src="images/plastic-tee.jpg" alt="Plastic golf tees">
+        <div class="card-body">
+          <h3>Plastic Golf Tees</h3>
+          <p>Durable plastic golf tees, long service life, custom colors and sizes available.</p>
+          <div class="spec">Custom size & logo · Bulk carton packing</div>
+          <a class="card-link" href="#contact">Ask for price →</a>
+        </div>
+      </article>
+      <!--4 Golf Grips-->
+      <article class="card">
+        <img class="ph" src="images/golf-grip.jpg" alt="Golf grips">
+        <div class="card-body">
+          <h3>Golf Grips</h3>
+          <p>Multiple styles golf club grips, non-slip performance, custom color options.</p>
+          <div class="spec">Custom style & color · Container order supported</div>
+          <a class="card-link" href="#contact">Ask for price →</a>
+        </div>
+      </article>
+      <!--5 Golf Balls-->
+      <article class="card">
+        <img class="ph" src="images/golf-ball.jpg" alt="Custom logo golf balls">
+        <div class="card-body">
+          <h3>Custom Golf Balls</h3>
+          <p>Standard golf balls, support personalized custom logo printing for promotion.</p>
+          <div class="spec">Custom logo · Bulk / gift-box packing</div>
+          <a class="card-link" href="#contact">Ask for price →</a>
+        </div>
+      </article>
+      <!--6 Custom Golf Accessories & Packaging-->
+      <article class="card">
+        <img class="ph" src="images/golf-accessories-pack.jpg" alt="Custom golf accessories and packaging">
+        <div class="card-body">
+          <h3>Custom Accessories & Packaging</h3>
+          <p>Golf ball markers, divot tools, golf towels, plus custom bags & gift boxes.</p>
+          <div class="spec">Full OEM service · Various packaging choices</div>
+          <a class="card-link" href="#contact">Start a project →</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+<!-- ===== 规格 ===== -->
+<section class="spec-wrap" id="specs">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">Specifications</span>
+      <h2 class="serif">Reference specification sheet</h2>
+      <p>Replace the data below with your exact production parameters. Custom dimensions, printing and packing are acceptable.</p>
+    </div>
+    <table>
+      <thead>
+        <tr><th>Item</th><th>Material</th><th>Available Length</th><th>Custom Logo</th><th>Packing</th><th>MOQ</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Bamboo Golf Tee</td><td>Natural bamboo</td><td>42-83mm</td><td>Yes</td><td>1000pcs/carton</td><td>10000 pcs</td></tr>
+        <tr><td>Wood Golf Tee</td><td>Hardwood</td><td>42-83mm</td><td>Yes</td><td>1000pcs/carton</td><td>10000 pcs</td></tr>
+        <tr><td>Plastic Golf Tee</td><td>Plastic</td><td>Custom</td><td>Yes</td><td>Poly bag + carton</td><td>5000 pcs</td></tr>
+        <tr><td>Golf Grip</td><td>Rubber</td><td>Standard</td><td>Yes</td><td>Individual poly bag</td><td>500 pcs</td></tr>
+        <tr><td>Custom Golf Ball</td><td>Surlyn</td><td>Standard</td><td>Yes</td><td>Box / bulk</td><td>500 dozens</td></tr>
+      </tbody>
+    </table>
+    <p class="table-note">Dimension tolerance ±0.2 mm. Custom colours, printing and various packaging solutions are available on request.</p>
+  </div>
+</section>
+<!-- ===== 优势 ===== -->
+<section id="why">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">Why Work With Us</span>
+      <h2 class="serif">Built for repeat B2B orders</h2>
+      <p>Four key advantages valued by global golf-goods buyers.</p>
+    </div>
+    <div class="grid-why">
+      <div class="why-item"><div class="num">01</div><div><h4>Factory-direct pricing</h4><p>Source manufacturer without middleman markup, competitive cost for bulk orders.</p></div></div>
+      <div class="why-item"><div class="num">02</div><div><h4>Samples in 5-7 days</h4><p>Stock samples fast delivery; custom logo samples finished within one week.</p></div></div>
+      <div class="why-item"><div class="num">03</div><div><h4>Full inspection before shipping</h4><p>Dimension, appearance and packing inspection with QC photo reports before dispatch.</p></div></div>
+      <div class="why-item"><div class="num">04</div><div><h4>Full OEM & packaging service</h4><p>Custom logo, color, size and multiple packaging options, FOB / CIF / DDP shipping terms supported.</p></div></div>
+    </div>
+  </div>
+</section>
+<!-- ===== 流程 ===== -->
+<section class="process" id="process">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">OEM Process</span>
+      <h2 class="serif">From enquiry to delivery</h2>
+      <p>Typical timeline for custom golf-accessory orders — mass production within 25-35 days after deposit.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><b>01</b><h4>Enquiry</h4><p>Send drawings, photos or sample together with target quantity and requirements.</p></div>
+      <div class="step"><b>02</b><h4>Quotation</h4><p>Detailed price, MOQ, lead-time and shipping terms within 12 working hours.</p></div>
+      <div class="step"><b>03</b><h4>Sample</h4><p>Produce sample for customer confirmation within 5-7 working days.</p></div>
+      <div class="step"><b>04</b><h4>Production</h4><p>Bulk production after deposit, complete QC before shipment.</p></div>
+    </div>
+  </div>
+</section>
+<!-- ===== 联系 ===== -->
+<section id="contact">
+  <div class="wrap contact-grid">
+    <div>
+      <div class="sec-head" style=" margin-bottom:0;">
+        <span class="tag">Contact</span>
+        <h2 class="serif">Let's talk about your order</h2>
+        <p>Tell us item, quantity and destination port, you will receive a complete formal quotation.</p>
+      </div>
+      <div class="contact-list">
+        <div class="ci"><div class="ic">✉</div><div><b>Email</b><span>mabel.qianqing@foxmail.com</span></div></div>
+        <div class="ci"><div class="ic">☎</div><div><b>WhatsApp / Phone</b><span>+86 13026212076</span></div></div>
+        <div class="ci"><div class="ic">⌂</div><div><b>Factory</b><span>Ganzhou, Jiangxi, China</span></div></div>
+        <div class="ci"><div class="ic">◷</div><div><b>Response time</b><span>Within 12 hours (Mon-Sat)</span></div></div>
+      </div>
+    </div>
+    <form class="form" action="mailto:mabel.qianqing@foxmail.com" method="post" enctype="text/plain">
+      <h3>Send an enquiry</h3>
+      <p class="small">All messages go directly to our sales team.</p>
+      <div class="field"><label>Your name</label><input type="text" name="name" placeholder="John Smith" required></div>
+      <div class="field"><label>Email</label><input type="email" name="email" placeholder="you@company.com" required></div>
+      <div class="field"><label>Product & quantity</label><input type="text" name="product" placeholder="Bamboo golf tees, 50,000 pcs"></div>
+      <div class="field"><label>Message</label><textarea name="message" placeholder="Destination port, custom logo requirement, target price..."></textarea></div>
+      <button class="send" type="submit">Send Enquiry</button>
+    </form>
+  </div>
+</section>
+<!-- ===== 页脚 ===== -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo"><i></i><span>Qianqing Sports</span></div>
+        <p>Jiangxi Qianqing Sports Culture Development Co., Ltd. Manufacturer & exporter of full-range custom golf accessories, ISO9001 & CE certified. Serving importers and distributors worldwide.</p>
+      </div>
+      <div class="foot-col">
+        <h5>Products</h5>
+        <a href="#products">Bamboo Golf Tees</a>
+        <a href="#products">Wood Golf Tees</a>
+        <a href="#products">Plastic Golf Tees</a>
+        <a href="#products">Golf Grips</a>
+        <a href="#products">Custom Golf Accessories</a>
+      </div>
+      <div class="foot-col">
+        <h5>Company</h5>
+        <a href="#why">Why Us</a>
+        <a href="#process">OEM Process</a>
+        <a href="#specs">Specifications</a>
+      </div>
+      <div class="foot-col">
+        <h5>Contact</h5>
+        <a href="#contact">mabel.qianqing@foxmail.com</a>
+        <a href="#contact">+86 13026212076</a>
+        <a href="#contact">Ganzhou, Jiangxi, China</a>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 Jiangxi Qianqing Sports Culture Development Co., Ltd. All rights reserved.</span>
+      <span>Made for B2B buyers worldwide.</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
